@@ -18,7 +18,7 @@ I'm an AI engineer with 4+ years building software for Korean manufacturing and 
 - **Machine-vision PoC (EZGEO)** and a smart-farm dashboard MVP (GSF System).
 ### Community
  
-- **freeCodeCamp Korea:** organizer since 2018. I run weekly meetups, a 1,100-member Meetup group and an 850-member Discord, and helped launch the Busan and Ulsan chapters.
+- **freeCodeCamp Korea:** organizer since 2018. I run weekly meetups, a 1,100-member Meetup group and an 850-member Discord, and helped manage and coordinate the Busan and Ulsan chapters.
 - **Dev Korea speaker (2026):** three AI talks, each to 100+ developers.
   - *AI: The Fixed Origins, Current Trends, and How Developers Can Adapt* (Sep)
   - *AI: Clarity Amongst Hype, Uncertainty, and Instability* (Oct)
